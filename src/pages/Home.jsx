@@ -172,7 +172,7 @@ const Home = () => {
               </div>
               {/* Floating trust badge */}
               <div className="absolute -bottom-4 -left-4 bg-[#0A6B6B] text-white p-4 rounded-2xl shadow-clinic">
-                <p className="text-2xl font-bold text-white leading-none">12+ Yrs</p>
+                <p className="text-2xl font-bold text-white leading-none">6+ Yrs</p>
                 <p className="text-[10px] text-white/80 uppercase tracking-wider font-semibold mt-1">Clinical Expertise</p>
               </div>
             </motion.div>

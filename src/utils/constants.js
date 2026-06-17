@@ -4,6 +4,7 @@ export const CLINIC = {
   shortName: 'Regain Wellness',
   tagline: 'Restoring Movement. Rebuilding Lives.',
   phone: import.meta.env.VITE_CLINIC_PHONE || '+91 90039 66796',
+  phone2: '+91 79041 46796',
   email: import.meta.env.VITE_CLINIC_EMAIL || 'regainwellnessphysio@gmail.com',
   address: 'Coimbatore, Tamil Nadu, India',
   mapUrl: 'https://maps.app.goo.gl/VkTeXGGWgELfhUWk6',
@@ -170,9 +171,9 @@ export const TESTIMONIALS = [
 
 // ─── Stats ───────────────────────────────────────────────────────────────────
 export const STATS = [
-  { value: '1500+', label: 'Happy Patients', icon: 'FaUsers' },
+  { value: '700+', label: 'Happy Patients', icon: 'FaUsers' },
   { value: '1', label: 'Expert Therapist', icon: 'FaUserMd' },
-  { value: '12+', label: 'Years Experience', icon: 'FaAward' },
+  { value: '6+', label: 'Years Experience', icon: 'FaAward' },
   { value: '92%', label: 'Success Rate', icon: 'FaStar' },
 ]
 

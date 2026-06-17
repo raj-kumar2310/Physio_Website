@@ -37,6 +37,7 @@ const BRANCHES = [
     name: 'Regain Wellness – Kuniyamuthur',
     address: 'Kuniyamuthur,\nCoimbatore, Tamil Nadu 641008',
     phone: '+91 90039 66796',
+    phone2: '+91 79041 46796',
     email: 'regainwellnessphysio@gmail.com',
     hours: ['Monday – Saturday: 9:00 AM – 7:00 PM', 'Sunday: 9:00 AM – 1:00 PM'],
     directions: 'https://maps.app.goo.gl/VkTeXGGWgELfhUWk6',
@@ -358,6 +359,12 @@ const Contact = () => {
                       <FaPhone className="w-4 h-4 text-primary-400 flex-shrink-0" />
                       <a href={`tel:${branch.phone}`} className="text-[13px] text-secondary-500 hover:underline font-medium">{branch.phone}</a>
                     </div>
+                    {branch.phone2 && (
+                      <div className="flex items-center gap-3">
+                        <FaPhone className="w-4 h-4 text-primary-400 flex-shrink-0" />
+                        <a href={`tel:${branch.phone2}`} className="text-[13px] text-secondary-500 hover:underline font-medium">{branch.phone2}</a>
+                      </div>
+                    )}
                     {/* Email */}
                     <div className="flex items-center gap-3">
                       <FaEnvelope className="w-4 h-4 text-primary-400 flex-shrink-0" />
@@ -469,7 +476,12 @@ const Contact = () => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:+919003966796">
                 <button className="flex items-center gap-2 bg-white text-secondary-600 hover:bg-accent-100 font-bold text-sm px-6 py-3.5 rounded-xl transition-all cursor-pointer shadow-md">
-                  <FaPhone className="w-4 h-4" /> Call Us
+                  <FaPhone className="w-4 h-4" /> Call 1
+                </button>
+              </a>
+              <a href="tel:+917904146796">
+                <button className="flex items-center gap-2 bg-white text-secondary-600 hover:bg-accent-100 font-bold text-sm px-6 py-3.5 rounded-xl transition-all cursor-pointer shadow-md">
+                  <FaPhone className="w-4 h-4" /> Call 2
                 </button>
               </a>
               <a href="https://wa.me/919003966796" target="_blank" rel="noopener noreferrer">

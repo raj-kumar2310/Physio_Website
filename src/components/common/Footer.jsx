@@ -8,6 +8,7 @@ import { CLINIC } from '../../utils/constants'
 const Footer = () => {
   const callNumber = CLINIC.phone.replace(/[^0-9+]/g, '')
   const waNumber = CLINIC.phone.replace(/[^0-9]/g, '')
+  const callNumber2 = CLINIC.phone2 ? CLINIC.phone2.replace(/[^0-9+]/g, '') : ''
 
   return (
     <footer className="bg-[#054545] text-white pt-16 pb-6">
@@ -73,14 +74,26 @@ const Footer = () => {
               </div>
               <div>
                 <p className="mb-1"><span className="font-semibold text-white">Phone:</span> {CLINIC.phone}</p>
-                <div className="flex items-center gap-3 mt-2">
+                {CLINIC.phone2 && (
+                  <p className="mb-1"><span className="font-semibold text-white">Alt Phone:</span> {CLINIC.phone2}</p>
+                )}
+                <div className="flex flex-wrap items-center gap-3 mt-2">
                   <a
                     href={`tel:${callNumber}`}
                     className="inline-flex items-center gap-1.5 bg-white/10 hover:bg-[#FF6B35] text-[#F5F5DC] hover:text-white text-[12px] font-semibold px-3 py-1.5 rounded-full transition-all"
                     aria-label="Call Us"
                   >
-                    <FaPhone size={11} /> Call
+                    <FaPhone size={11} /> Call 1
                   </a>
+                  {CLINIC.phone2 && (
+                    <a
+                      href={`tel:${callNumber2}`}
+                      className="inline-flex items-center gap-1.5 bg-white/10 hover:bg-[#FF6B35] text-[#F5F5DC] hover:text-white text-[12px] font-semibold px-3 py-1.5 rounded-full transition-all"
+                      aria-label="Call Alt"
+                    >
+                      <FaPhone size={11} /> Call 2
+                    </a>
+                  )}
                   <a
                     href={`https://wa.me/${waNumber}`}
                     target="_blank"
