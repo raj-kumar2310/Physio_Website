@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Radiating dots/lines around upper knee -->
+  <path d="M140 115 l-15 -10 M130 135 l-20 -5 M145 155 l-15 10" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+  <path d="M260 115 l15 -10 M270 135 l20 -5 M255 155 l15 10" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Radiating dots/lines around lower knee -->
+  <path d="M145 255 l-15 -10 M130 275 l-20 5 M140 295 l-15 10" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+  <path d="M255 255 l15 -10 M270 275 l20 5 M260 295 l15 10" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Femur (Upper Bone) -->
+  <path d="M 180 80 C 180 110, 160 120, 150 140 C 140 160, 155 170, 175 165 C 190 160, 210 160, 225 165 C 245 170, 260 160, 250 140 C 240 120, 220 110, 220 80" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <!-- Meniscus / Joint Space Detail -->
+  <path d="M 155 155 Q 200 145 245 155" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" />
+
+  <!-- Tibia (Lower Main Bone) -->
+  <path d="M 160 250 C 150 250, 160 280, 175 290 C 175 300, 170 320, 170 320 M 240 250 C 250 250, 240 280, 225 290 C 225 300, 230 320, 230 320" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+  <path d="M 160 245 Q 200 260 240 245" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" />
+
+  <!-- Fibula (Lower Side Bone) -->
+  <path d="M 150 265 L 150 320 M 160 265 L 160 320" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Text: REGAIN WELLNESS -->
+  <text x="200" y="195" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">
+    <tspan font-weight="900">REGAIN</tspan> <tspan font-weight="300">WELLNESS</tspan>
+  </text>
+
+  <!-- Banner for PHYSIOTHERAPY CLINIC -->
+  <rect x="50" y="205" width="300" height="30" fill="#FFFFFF" />
+  <text x="200" y="226" font-family="'Times New Roman', Georgia, serif" font-size="18" fill="#0A6B6B" text-anchor="middle" letter-spacing="2">PHYSIOTHERAPY CLINIC</text>
+</svg>
