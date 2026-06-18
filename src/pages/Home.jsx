@@ -189,7 +189,11 @@ const Home = () => {
                 Empowering Your Journey to <span className="text-secondary-500">Pain-Free Living</span>
               </h2>
               <p className="text-neutral-600 leading-relaxed mb-6">
-                Regain Wellness Physiotherapy Center was established in June 2024 under the clinical leadership of <strong>Dr. Mohammed Irshath (BPT, MIAP)</strong>. Our center has grown into a trusted destination in Coimbatore for advanced pain relief and comprehensive physical rehabilitation.
+                Regain Wellness Physiotherapy Center was established in June 2024 under the clinical leadership of <strong>Dr. Mohammed Irshath (BPT, MIAP) at Address
+                  Lakshmi nagar,
+                  Near nehru aeronautical college,
+                  Edayarpalayam, Kuniyamuthur
+                  Coimbatore</strong>. Our center has grown into a trusted destination in Coimbatore for advanced pain relief and comprehensive physical rehabilitation.
               </p>
               <p className="text-neutral-600 leading-relaxed mb-8">
                 We design highly personalized treatment pathways combining advanced manual therapy, state-of-the-art modality tech, and progressive strengthening programs. Our target is not just symptom management, but finding the root cause of your pain to facilitate long-term health.

@@ -133,7 +133,7 @@ const Hero = () => {
             'Now accepting new patients',
             'No referral required',
             '6+ Years of Clinical Expertise',
-            'Home based physiotherapy',
+            'Home based physiotherapy also Available',
           ].map((item) => (
             <span key={item} className="flex items-center gap-2 font-medium">
               <FaCheckCircle className="w-4 h-4 text-secondary-400 flex-shrink-0" />
